@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, cite it."
+title: "Affine extensions in Nagy and Weiner’s projective 2-Sidon problem over F₁₇. A parity proof revisiting Al-Seraji’s classification"
+authors:
+  - name: "Haobo Ma"
+  - name: "Wenlin Zhang"
+date-released: "2026-12-24"
+version: "2"
+url: "https://mathesis-omega-research.apps.chrono-ai.fun/papers/nagy-weiner-2026-projective-sidon-order-17?version=2"
+license: "CC-BY-4.0"

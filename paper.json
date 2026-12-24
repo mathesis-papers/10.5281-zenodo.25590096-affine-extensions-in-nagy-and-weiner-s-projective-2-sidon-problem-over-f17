@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 69360,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "ed48e5db8e297eead0fb023e6cfd5b8bcfdb86b07fa84fc72f42ed1f01ba976f",
+      "sha256": "ed48e5db8e297eead0fb023e6cfd5b8bcfdb86b07fa84fc72f42ed1f01ba976f"
+    },
+    "source": {
+      "bytes": 8617,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "84614ecaabea1f619ffc5b6e43fb272f37f5a8b488d0aba6b1e04e759cdca713",
+      "sha256": "84614ecaabea1f619ffc5b6e43fb272f37f5a8b488d0aba6b1e04e759cdca713"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "For Nagy and Weiner’s Problem 6.4 (arXiv:2610.28541v1, §6, p. 19), we give a parity proof of the maximum six for q = 17, h = 2 implicit in Al-Seraji’s 2010 classification (Tables 3.4, 3.7, 4.6 and 4.7). Every five-point set extends, and exactly 272 have a unique affine extension. The 3264 extremal affine sets fall into twelve affine equivalence classes.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 2,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "1dfcacd008602c26040f1c4eea932550c5b7fc3e",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/1dfcacd008602c26040f1c4eea932550c5b7fc3e/D5/S3/Arith/FiniteFields/ProjectiveSidon17.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 69360,
+      "sha256": "ed48e5db8e297eead0fb023e6cfd5b8bcfdb86b07fa84fc72f42ed1f01ba976f",
+      "url": "/api/v1/collected-papers/nagy-weiner-2026-projective-sidon-order-17/files/pdf?version=2"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-24T05:55:53.794047112Z",
+    "record": "nagy-weiner-2026-projective-sidon-order-17",
+    "repository_name": "10.5281-zenodo.25590096-affine-extensions-in-nagy-and-weiner-s-projective-2-sidon-problem-over-f17",
+    "source": {
+      "bytes": 8617,
+      "sha256": "84614ecaabea1f619ffc5b6e43fb272f37f5a8b488d0aba6b1e04e759cdca713",
+      "url": "/api/v1/collected-papers/nagy-weiner-2026-projective-sidon-order-17/files/source?version=2"
+    },
+    "title": "Affine extensions in Nagy and Weiner’s projective 2-Sidon problem over F₁₇. A parity proof revisiting Al-Seraji’s classification",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-24T05:55:53.794047112Z",
+        "revision": "2",
+        "version": 2,
+        "version_label": null
+      }
+    ],
+    "work": "nagy-weiner-2026-projective-sidon-order-17"
+  }
+}

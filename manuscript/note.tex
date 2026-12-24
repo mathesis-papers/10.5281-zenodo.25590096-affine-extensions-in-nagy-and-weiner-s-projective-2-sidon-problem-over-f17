@@ -1,0 +1,290 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Affine extensions in Nagy and Weiner's projective 2-Sidon problem over F17 revisiting Al-Seraji's classification},pdfauthor={Haobo Ma and Wenlin Zhang},pdfsubject={Six-point sets on the projective line; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\F}{\mathbb F_{17}}
+\newcommand{\G}{\mathrm{PGL}_2(17)}
+\title{Affine extensions in Nagy and Weiner's projective\\
+$2$-Sidon problem over $\F$\\
+\large A parity proof revisiting Al-Seraji's classification}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{20 December 2026}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+For Nagy and Weiner's Problem~6.4 (arXiv:2610.28541v1, \S6, p.~19),
+we give a parity proof of the maximum six for $q=17$, $h=2$ implicit
+in Al-Seraji's 2010 classification \cite[Tables 3.4, 3.7, 4.6 and 4.7]{AS}.
+Every five-point set extends, and exactly $272$ have a unique affine extension.
+The $3264$ extremal affine sets fall into twelve affine equivalence classes.
+\end{abstract}
+
+\section{The question and the classification}
+Nagy and Weiner \cite[Problem~6.4, p.~19]{NW} ask,
+\textquotedblleft Determine the maximum size of a projective $h$-Sidon set.\textquotedblright{}
+We consider $h=2$ over the field $\F$ of residues modulo $17$.
+In their terminology, $S\subseteq\F$ is a projective $2$-Sidon set if, for every
+$[a:b:c]$ in $\mathrm{PG}(2,17)$ with $b^2-ac\ne0$, the equation
+\begin{equation}\label{eq}
+ auv+b(u+v)+c=0
+\end{equation}
+has at most two unordered solutions $\{u,v\}\subseteq S$ with $u\ne v$.
+The bound $n^2-7n+11\le17$ of Feneux, Neri and Santonastaso
+\cite[Theorem~4.2 and its discussion, p.~11]{FNS} allows $n=7$ but excludes $n=8$.
+
+It is useful to allow the point $\infty$ as well. Write $X=\F\cup\{\infty\}$,
+representing $u$ by $(u,1)^t$ and $\infty$ by $(1,0)^t$. Call a subset of
+$X$ \emph{good} if each nonsingular symmetric matrix
+$M=\left(\begin{smallmatrix}a&b\\b&c\end{smallmatrix}\right)$ gives at most
+two distinct unordered pairs of distinct points $U,V$ with $U^t M V=0$.
+This agrees with \eqref{eq} on $\F$. A change of coordinates by an
+invertible matrix $T$ replaces $M$ by $T^t M T$, permuting the forms.
+Thus goodness is invariant under the group $G=\G$ of fractional linear maps.
+
+\begin{theorem}\label{main}
+On the line $X=\F\cup\{\infty\}$, require that each nonsingular
+symmetric bilinear form on $\F^2$ make at most two unordered pairs
+of distinct selected projective points orthogonal.
+The maximum size is six. The extremal sets are the $4896$ distinct
+fractional linear images over $\F$ of $S_0=\{\infty,0,1,2,3,5\}$.
+Exactly $3264$ avoid $\infty$, including $\{0,1,4,8,11,16\}$.
+\end{theorem}
+
+Al-Seraji \cite[pp.~10, 50--51]{AS} lists ten types of six points
+on a conic. Only $B_2$ has no point on three bisecants, the geometric
+condition equivalent to goodness by the chord calculation below.
+Its stabilizer is trivial. Five points determine the conic, whose
+projectivities act on the parameters as $\G$ by the quadratic
+parametrization and the automorphism theorem for the projective line.
+Thus $B_2$ corresponds to the unique type $H_2$ with trivial stabilizer
+in \cite[Table~3.4, p.~21]{AS}. No row of \cite[Table~3.7, pp.~24--25]{AS}
+has all seven deletions of type $H_2$. We recover this bound directly.
+
+\newpage
+\section{Four types of five-point sets}
+Nagy and Weiner bound the number of forbidden sixth points by counting
+pairings \cite[proof of Theorem~6.3, p.~20]{NW}. Here the coincidences
+among those forbidden points matter. We compute them for four configurations
+and show that one configuration occurs exactly once in each good six-set.
+
+There is a unique element of $G$ carrying any ordered triple of distinct
+points to $(\infty,0,1)$. Indeed, move the first point $p$ to infinity
+by $x\mapsto 1/(x-p)$ if necessary, then translate and scale. A map fixing
+all three is the identity. Thus $|G|=18\cdot17\cdot16=4896$.
+
+For four points, normalize the first three and call the fourth coordinate
+$t$. Swapping consecutive entries changes $t$ to $1/t$, $1-t$ or $1/t$,
+respectively, by renormalization. The orbits of these operations partition
+the possible values into three classes
+\[
+ A=\{2,9,16\},\quad B=\{3,6,8,10,12,15\},\quad C=\{4,5,7,11,13,14\}.
+\]
+For a five-set $D$, label each point by the class left upon deleting it.
+The multiset of labels, its \emph{profile}, is invariant under $G$.
+
+\begin{lemma}\label{five}
+The fractional linear group on $\F\cup\{\infty\}$ has the following
+orbits of five-sets $D$, with representatives
+$\{\infty,0,1,r,s\}$. Labels are in that order. The last column lists
+all $x\notin D$ for which $D\cup\{x\}$ has at most two distinct-point pairs orthogonal
+for each nonsingular symmetric form.
+\begin{center}
+\begin{tabular}{ccccc}
+\toprule
+$(r,s)$ & Labels & Stabilizer order & Orbit size & Extensions $x$\\
+\midrule
+$(2,3)$ & $C A B B A$ & 2 & 2448 & $5,7,13,15$\\
+$(2,5)$ & $C C C C A$ & 4 & 1224 & $3,7,9,15$\\
+$(2,6)$ & $C C B B A$ & 2 & 2448 & $15,16$\\
+$(3,7)$ & $C B B C B$ & 2 & 2448 & $2,10,11,14$\\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{lemma}
+
+\begin{proof}
+For the five deletions the fourth coordinates may be taken as
+\[
+ \frac{r(s-1)}{s(r-1)},\quad
+ \frac{s-1}{r-1},\quad \frac{s}{r},\quad s,\quad r.
+\]
+This distinguishes the rows, also classified in \cite[Table~3.2, p.~20]{AS}. In rows one and three
+the stabilizer fixes the uniquely labelled point and permutes the two
+points of another label. The latter action is faithful since fixing both
+would fix three points. Hence the order is at most two.
+
+In row two the stabilizer fixes the point labelled $A$. If it fixes any
+second point, send those two points to $0,\infty$. A map fixing them acts
+by multiplication on the other three points. Its order divides both $16$
+and $3$, since all cycles on nonzero finite points have the multiplier's
+order. Thus the stabilizer acts freely on the four points labelled $C$.
+In row four the same argument shows that its action on the two points
+labelled $C$ is faithful. The stated orders are therefore upper bounds.
+The corresponding lower bounds on orbit sizes sum to
+$2448+1224+2448+2448=\binom{18}{5}$. This proves equality and exhausts
+the five-sets.
+
+For the last column, each point has a unique orthogonal point for a given
+form, since its orthogonal space has dimension one. Three solution pairs
+must therefore form a matching. Suppose $\infty$ is paired with $v$.
+Then $av+b=0$ and $a\ne0$. After scaling to $a=1$, the other two pairs
+must have equal products after subtracting $v$ from each entry.
+Conversely any such equality works: the common product $k$ is nonzero,
+and $b=-v$, $c=v^2-k$ give discriminant $k$. Indeed, for finite
+$i,j$ the equation then reads $(i-v)(j-v)=k$.
+
+Put $E=\{0,1,r,s\}$. For each $v\in E$ and each $w\in E\setminus\{v\}$,
+write $\{i,j\}=E\setminus\{v,w\}$. Pairing $x$ with $w$ forbids
+\[
+ x=v+\frac{(i-v)(j-v)}{w-v}.
+\]
+If $v=x$, split $E$ into $\{i,j\},\{k,l\}$ and forbid
+$x=(ij-kl)/(i+j-k-l)$. A zero denominator gives no solution, since
+equal sums and products would identify the pairs. For clarity, the
+three residues for each choice of $v$ are given below, retaining repeats
+and entries of $E$. For fixed $v\in E$ take $w$ in increasing order.
+For $v=x$ take $i=0$ and $j=1,r,s$ in turn.
+A dash means a zero denominator.
+\begin{center}
+\small
+\begin{tabular}{cccccc}
+\toprule
+$(r,s)$ & $0$ & $1$ & $r$ & $s$ & $x$\\
+\midrule
+$(2,3)$ & $6,10,12$ & $16,16,9$ & $11,4,4$ & $8,10,14$ & $10,10,{-}$\\
+$(2,5)$ & $10,11,14$ & $14,14,5$ & $12,8,14$ & $6,14,4$ & $13,14,16$\\
+$(2,6)$ & $12,3,6$ & $13,13,11$ & $4,10,11$ & $14,8,7$ & $9,8,5$\\
+$(3,7)$ & $4,8,15$ & $6,15,12$ & $0,9,13$ & $6,8,5$ & $8,15,16$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Removing $E$ and the listed residues from $\F$ gives the extensions.
+\end{proof}
+
+\section{A unique deletion}
+\begin{proof}[Proof of Theorem~\ref{main}]
+Each good six-set is counted six times by its five-point subsets.
+Lemma~\ref{five} gives precisely
+\[
+ (2448\cdot4+1224\cdot4+2448\cdot2+2448\cdot4)/6=4896
+\]
+such sets, including $S_0$ by the first row. Deleting
+$\infty,0,1,2,3,5$ in turn from $S_0$ gives the profiles
+\[
+ BBBCC,\quad AABBC,\quad BBBCC,\quad ABBCC,\quad ACCCC,\quad AABBC.
+\]
+The letters are sorted. These multiplicities also follow from the
+$H_2$ row of \cite[Table~3.4]{AS}, since $x\mapsto2-x$ takes
+$\{\infty,0,1,-1,2,-3\}$ to $S_0$. A symmetry carries the
+profile of a deletion to the same profile at the image point.
+Thus the stabilizer of $S_0$ fixes $2$ and $3$ and preserves $\{\infty,1\}$.
+In the coordinate $(x-2)/(x-3)$ this means multiplication preserving
+$\{1,1/2\}$. A swap would require $(1/2)^2=1$, impossible in $\F$.
+The stabilizer is trivial, so this single orbit accounts for every good
+six-set.
+
+Consequently each good six-set contains exactly one five-set of profile
+$ACCCC$. A good seven-set would give seven incidences between its six-sets
+and such five-sets. Each such five-set lies in exactly two of the six-sets,
+a contradiction. Goodness passes to subsets, so this excludes every larger size.
+
+By transitivity each point is in $4896\cdot6/18$ good six-sets. Avoiding
+$\infty$ leaves $3264$. Finally $x\mapsto(x-4)/(13x)$ carries the stated
+affine example onto $S_0$.
+\end{proof}
+
+\begin{corollary}
+For a five-set $D\subseteq\F$ let $e(D)$ count $x\in\F\setminus D$
+such that $D\cup\{x\}$ is projective $2$-Sidon, i.e., each equation
+$auv+b(u+v)+c=0$ over $\F$ with $b^2\ne ac$ holds for at most two
+unordered pairs of distinct elements. The frequencies for $e=1,2,3,4$
+are respectively $272,1496,1360,3060$. The six-element projective
+$2$-Sidon sets form twelve classes under $x\mapsto ax+b$ with
+$a\ne0$, each of size $272$.
+\end{corollary}
+\begin{proof}
+On the full line, $2448$ five-sets have two extensions and $6120$ have
+four. In the family of $N$ sets with $d$ extensions, transitivity
+gives $13N/18$ avoiding infinity and $dN/18$ admitting infinity as an
+extension. The latter lose one choice on the affine line. This yields the
+four frequencies.
+
+Each extremal set has trivial stabilizer even in the full group.
+Thus affine orbits have size $17\cdot16$, giving $3264/272=12$ classes.
+Explicit representatives are the images of $\{\infty,0,1,2,3,5\}$
+under $x\mapsto1/(x-p)$ for the twelve omitted points $p$.
+Two maps with the same pole differ by affine postcomposition.
+Conversely, affine equivalence of the images forces the maps to agree
+after such a postcomposition by triviality of the stabilizer.
+\end{proof}
+
+\section{Chords of the conic}
+A set is in general position on level two if no three points are collinear
+and no point outside the set lies on three of its secants
+\cite[Definition~6.1, p.~18]{NW}.
+
+\begin{corollary}
+On the conic $X^2=YZ$ in $\mathrm{PG}(2,17)$ the maximum size of a set
+with no three of its chords concurrent outside the set is six.
+\end{corollary}
+\begin{proof}
+Parametrize by $[u:u^2:1]$ and $[0:1:0]$ at infinity. No line meets
+the conic in more than two points, by substitution. As in \cite[p.~19]{NW},
+$[-b:c:a]$ lies on a chord with finite parameters $u,v$ exactly when
+\eqref{eq} holds. For the chord from $\infty$ to $v$ the condition is
+$av+b=0$. A point off the conic has $b^2-ac\ne0$, and a conic point on a
+chord is an endpoint. Thus the level-two condition of
+\cite[Definition~6.1]{NW} is exactly goodness.
+\end{proof}
+
+The conic therefore supplies a six-point example for the unrestricted
+plane problem \cite[Problem~6.2, p.~18]{NW}. By duality the six lines
+in the corresponding arrangement have fifteen intersections, and
+$6+15\cdot16-3\binom64=201$ lines meet those intersections
+\cite[Lemma~4.4, p.~14]{NW}.
+
+\paragraph{Verification.}
+In \href{https://github.com/the-omega-institute/trureturing/blob/1dfcacd008602c26040f1c4eea932550c5b7fc3e/D5/S3/Arith/FiniteFields/ProjectiveSidon17.lean}{\texttt{ProjectiveSidon17.lean}},
+\texttt{result} proves the affine example has size six and satisfies the
+condition, and bounds every affine example by six.
+In \href{https://github.com/the-omega-institute/trureturing/blob/1dfcacd008602c26040f1c4eea932550c5b7fc3e/D5/S3/Arith/FiniteFields/ProjectiveSidon.lean}{\texttt{ProjectiveSidon.lean}},
+\texttt{checkGood\_sound} justifies testing normalized forms and
+\texttt{card\_le\_of\_certificate} justifies excluding sets normalized
+to contain $0,1$. The orbit classification, counts and conic consequence
+have written proofs. The accompanying \texttt{check.py} independently
+enumerates forms and subsets on the full line and compares the resulting
+families with the projective and affine orbits.
+
+\begin{thebibliography}{9}
+\bibitem{AS} N.~A.~M. Al-Seraji, \emph{The Geometry of the Plane of Order
+Seventeen and its Application to Error-Correcting Codes}, PhD thesis,
+University of Sussex, August 2010.
+\href{https://ndownloader.figshare.com/files/41103242}{Sussex Research Online}.
+\bibitem{FNS} E. Feneux, A. Neri and P. Santonastaso,
+\emph{Explicit higher order MDS codes of dimension three in every characteristic},
+4 December 2026. \href{https://arxiv.org/pdf/2612.07795v1}{arXiv:2612.07795v1}.
+\bibitem{NW} Z.~L. Nagy and Zs. Weiner, \emph{Extremal secant size distributions
+in projective planes}, 20 October 2026, \S6, pp.~18--20.
+\href{https://arxiv.org/pdf/2610.28541v1}{arXiv:2610.28541v1}.
+\end{thebibliography}
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}
